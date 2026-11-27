@@ -1,0 +1,21 @@
+Student_ID,Name,Maths,Physics,Chemistry,English,Computer,Total_Classes,Classes_Attended,Attendance_Percentage,Attendance_Status,Absent_Subjects,Missing_Subjects,Total_Marks,Percentage,Grade,Subjects_Passed,Subjects_Failed,Result,Rank
+101,Aarav,95,92.0,94,90,96,100,95,95.0,Good Attendance,0,0,467.0,93.4,A+,5,0,Pass,1.0
+102,Vihaan,88,85.0,90,87,90,100,88,88.0,Good Attendance,0,0,440.0,88.0,A,5,0,Pass,4.0
+103,Aditya,78,82.0,80,75,85,100,80,80.0,Good Attendance,0,0,400.0,80.0,A,5,0,Pass,5.0
+104,Rohan,70,72.0,68,74,76,100,72,72.0,Low Attendance,0,0,360.0,72.0,B,5,0,Pass,7.0
+105,Arjun,60,65.0,62,58,70,100,68,68.0,Low Attendance,0,0,315.0,63.0,C,5,0,Pass,12.0
+106,Kabir,55,50.0,60,58,57,100,55,55.00000000000001,Low Attendance,0,0,280.0,56.00000000000001,D,5,0,Pass,14.0
+107,Ishaan,45,48.0,50,52,55,100,74,74.0,Low Attendance,0,0,250.0,50.0,D,5,0,Pass,16.0
+108,Reyansh,35,40.0,38,42,45,100,60,60.0,Low Attendance,0,0,200.0,40.0,E,3,2,Fail,18.0
+109,Ananya,90,88.0,92,90,90,100,96,96.0,Good Attendance,0,0,450.0,90.0,A+,5,0,Pass,2.0
+110,Diya,92,90.0,88,90,90,100,92,92.0,Good Attendance,0,0,450.0,90.0,A+,5,0,Pass,2.0
+111,Myra,80,80.0,80,80,80,100,85,85.0,Good Attendance,0,0,400.0,80.0,A,5,0,Pass,5.0
+112,Kiara,72,70.0,75,73,70,100,75,75.0,Good Attendance,0,0,360.0,72.0,B,5,0,Pass,7.0
+113,Meera,65,68.0,70,66,71,100,70,70.0,Low Attendance,0,0,340.0,68.0,C,5,0,Pass,10.0
+114,Krishna,50,55.0,52,58,60,100,65,65.0,Low Attendance,0,0,275.0,55.00000000000001,D,5,0,Pass,15.0
+115,Dev,40,45.0,42,48,50,100,50,50.0,Low Attendance,0,0,225.0,45.0,E,5,0,Pass,17.0
+116,Avni,30,35.0,40,38,42,100,45,45.0,Low Attendance,0,0,185.0,37.0,F,2,3,Fail,19.0
+117,Shaurya,85,80.0,AB,88,82,100,72,72.0,Low Attendance,1,0,335.0,67.0,C,4,1,Fail,11.0
+118,Anika,75,,78,80,77,100,78,78.0,Good Attendance,0,1,,,Pending,4,0,Pending,
+119,Arnav,68,70.0,72,69,71,100,82,82.0,Good Attendance,0,0,350.0,70.0,B,5,0,Pass,9.0
+120,Saanvi,58,62.0,60,65,55,100,73,73.0,Low Attendance,0,0,300.0,60.0,C,5,0,Pass,13.0
