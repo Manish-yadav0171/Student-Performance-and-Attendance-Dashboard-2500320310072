@@ -1,22 +1,22 @@
 # Student Performance and Attendance Dashboard
 
-A Python-based dashboard built with Streamlit to analyze student academic performance and attendance.
+[![Live Demo](https://img.shields.io/badge/Live-Dashboard-FF4B4B?logo=streamlit)](https://student-performance-and-attendance-dashboard.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Built%20With-Streamlit-red?logo=streamlit)](https://streamlit.io/)
+
+**🚀 Live Dashboard:** [Open Project](https://student-performance-and-attendance-dashboard.streamlit.app/)
 
 ## Overview
-The project combines student marks and attendance data to generate academic insights, identify low-performing students, and monitor attendance.
+A Python-based interactive dashboard for analyzing student academic performance and attendance using data processing and visualization.
 
 ## Key Features
-- **Overview:** Student count, pass rate, average percentage, and topper.
+- **Overview:** Student statistics, pass rate, average percentage, and topper.
 - **Performance Analysis:** Subject averages, grades, and student rankings.
 - **Attendance Analysis:** Attendance percentages and low-attendance records.
-- **Student Records:** Search, filter, and view individual student details.
+- **Student Records:** Search, filter, and individual student details.
 
 ## Technologies
-- Python
-- Pandas and NumPy
-- Streamlit
-- Plotly
-- CSV datasets
+Python | Pandas | NumPy | Streamlit | Plotly | CSV
 
 ## Project Structure
 ```text
@@ -34,32 +34,30 @@ Student-Performance-Dashboard/
 
 ## Execution
 
-**1. Install dependencies**
+**Install dependencies**
 ```bash
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
-**2. Process datasets**
+**Process datasets**
 ```bash
 python src/data_processing.py
 ```
 
-**3. Run dashboard**
+**Run dashboard**
 ```bash
-python -m streamlit run app.py
+streamlit run app.py
 ```
-
-Open `http://localhost:8501` in your browser.
 
 ## Data Processing
 - Merges marks and attendance using Student ID.
 - Handles missing and absent marks.
-- Calculates total marks, percentages, grades, and ranks.
+- Calculates marks, percentages, grades, and rankings.
 - Classifies results as Pass, Fail, or Pending.
 - Identifies attendance below 75%.
 
 ## Objective
-To simplify student performance monitoring through data processing, analysis, and interactive visualizations.
+To simplify student performance monitoring through data analysis and interactive visualizations.
 
 **Project Type:** Academic Project  
 **Domain:** Data Analysis and Visualization
